@@ -1,13 +1,14 @@
 
-<?xml version="1.0" encoding="UTF-8" ?>
+<?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE html>
-<html b:version='2' class='v2'
-xmlns='http://www.w3.org/1999/xhtml'
-xmlns:b='http://www.google.com/2005/gml/b'
-xmlns:data='http://www.google.com/2005/gml/data'
-xmlns:expr='http://www.google.com/2005/gml/expr'>
+<html b:version='2'
+      xmlns='http://www.w3.org/1999/xhtml'
+      xmlns:b='http://www.google.com/2005/gml/b'
+      xmlns:data='http://www.google.com/2005/gml/data'
+      xmlns:expr='http://www.google.com/2005/gml/expr'>
 
 <head>
+<meta charset='UTF-8'/>
 <meta content='width=device-width, initial-scale=1' name='viewport'/>
 <b:include data='blog' name='all-head-content'/>
 <title><data:blog.pageTitle/></title>
@@ -16,7 +17,7 @@ xmlns:expr='http://www.google.com/2005/gml/expr'>
 *{box-sizing:border-box}
 body{margin:0;font-family:Arial,sans-serif;background:#f4f4f4;color:#222}
 a{text-decoration:none;color:inherit}
-.header{background:#b00020;color:white;text-align:center;padding:22px 10px}
+.header{background:#b00020;color:white;text-align:center;padding:24px 10px}
 .header h1{margin:0;font-size:32px}
 .header p{margin:8px 0 0}
 .menu{background:#222;display:flex;flex-wrap:wrap;justify-content:center}
@@ -65,7 +66,11 @@ a{text-decoration:none;color:inherit}
 <h2 class='section-title'>সর্বশেষ সংবাদ</h2>
 
 <b:section id='main' class='main' maxwidgets='1' showaddelement='no'>
-<b:widget id='Blog1' locked='true' title='সংবাদ' type='Blog' version='2' visible='true'/>
+<b:widget id='Blog1' locked='true' title='সংবাদ' type='Blog' version='2' visible='true'>
+<b:includable id='main' var='this'>
+<b:include name='super.main'/>
+</b:includable>
+</b:widget>
 </b:section>
 
 </div>

@@ -1,0 +1,79 @@
+
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE html>
+<html b:version='2' class='v2'
+xmlns='http://www.w3.org/1999/xhtml'
+xmlns:b='http://www.google.com/2005/gml/b'
+xmlns:data='http://www.google.com/2005/gml/data'
+xmlns:expr='http://www.google.com/2005/gml/expr'>
+
+<head>
+<meta content='width=device-width, initial-scale=1' name='viewport'/>
+<b:include data='blog' name='all-head-content'/>
+<title><data:blog.pageTitle/></title>
+
+<b:skin><![CDATA[
+*{box-sizing:border-box}
+body{margin:0;font-family:Arial,sans-serif;background:#f4f4f4;color:#222}
+a{text-decoration:none;color:inherit}
+.header{background:#b00020;color:white;text-align:center;padding:22px 10px}
+.header h1{margin:0;font-size:32px}
+.header p{margin:8px 0 0}
+.menu{background:#222;display:flex;flex-wrap:wrap;justify-content:center}
+.menu a{color:white;padding:14px 16px;display:block}
+.menu a:hover{background:#b00020}
+.breaking{max-width:1100px;margin:15px auto;background:white;padding:14px;border-left:5px solid #b00020}
+.container{max-width:1100px;margin:20px auto;padding:0 12px;min-height:300px}
+.section-title{border-left:5px solid #b00020;padding-left:12px}
+.main{background:white;padding:15px;border-radius:5px}
+.post{background:white;padding:15px;margin-bottom:15px;border-radius:5px}
+.post-title{color:#b00020}
+.post-body{line-height:1.8;font-size:16px}
+.post-body img{max-width:100%;height:auto}
+.footer{background:#222;color:white;text-align:center;padding:25px;margin-top:30px}
+@media(max-width:600px){
+.header h1{font-size:26px}
+.menu a{padding:11px 9px;font-size:14px}
+}
+]]></b:skin>
+</head>
+
+<body>
+
+<header class='header'>
+<h1>সময়ের সংবাদ</h1>
+<p>সত্যের পথে, সংবাদের সাথে</p>
+</header>
+
+<nav class='menu'>
+<a expr:href='data:blog.homepageUrl'>প্রচ্ছদ</a>
+<a href='/search/label/জাতীয়'>জাতীয়</a>
+<a href='/search/label/রাজনীতি'>রাজনীতি</a>
+<a href='/search/label/আন্তর্জাতিক'>আন্তর্জাতিক</a>
+<a href='/search/label/অর্থনীতি'>অর্থনীতি</a>
+<a href='/search/label/খেলাধুলা'>খেলাধুলা</a>
+<a href='/search/label/বিনোদন'>বিনোদন</a>
+<a href='/search/label/প্রযুক্তি'>প্রযুক্তি</a>
+</nav>
+
+<div class='breaking'>
+<strong>ব্রেকিং নিউজ:</strong>
+সময়ের সংবাদে আপনাকে স্বাগতম।
+</div>
+
+<div class='container'>
+<h2 class='section-title'>সর্বশেষ সংবাদ</h2>
+
+<b:section id='main' class='main' maxwidgets='1' showaddelement='no'>
+<b:widget id='Blog1' locked='true' title='সংবাদ' type='Blog' version='2' visible='true'/>
+</b:section>
+
+</div>
+
+<footer class='footer'>
+<p>© 2026 সময়ের সংবাদ। সর্বস্বত্ব সংরক্ষিত।</p>
+<p>সত্যের পথে, সংবাদের সাথে</p>
+</footer>
+
+</body>
+</html>
